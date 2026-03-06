@@ -1,0 +1,58 @@
+{% extends "nav.html" %}
+{% block content %}
+{% load static %}
+
+<!-- contact section start -->
+ <div class="Contact_section layout_padding">
+    <div class="container">
+      <h1 class="categories_text">Predict</h1>
+      <p class="dummy_text"></p>
+      <div class="email_box">
+        <div class="input_main">
+          <div class="container">
+            <form method="post">
+                {% csrf_token %}
+              
+              <div class="form-group">
+                <input type="text" class="email-bt" placeholder="Category:{{category}}" name="cat" disabled>
+              </div>
+              <div class="form-group">
+                <input type="text" class="email-bt" placeholder="Amount:{{amount}}" name="amt" disabled>
+              </div>
+              <div class="form-group">
+                <input type="text" class="email-bt" placeholder="Latitude:{{latitude}}" name="lat" disabled>
+              </div>
+              <div class="form-group">
+                <input type="text" class="email-bt" placeholder="Longitude:{{longitude}}" name="long" disabled>
+              </div>
+              <div class="form-group">
+                <input type="text" class="email-bt" placeholder="Merchant_lat:{{mlatitude}}" name="mlat" disabled>
+              </div>
+              <div class="form-group">
+                <input type="text" class="email-bt" placeholder="Merchant_long:{{mlongitude}}" name="mlong" disabled>
+              </div>
+              <div class="form-group">
+                <input type="text" class="email-bt" placeholder="Job:{{job}}" name="job" disabled>
+              </div>
+              <div class="form-group">
+                <input type="text" class="email-bt" placeholder="Prediction Credit Card Data:{{prediction_data}}:{{prediction}}" name="job" disabled>
+              </div>
+              
+              
+              </form>   
+          </div> 
+                         
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- contact section end -->
+ 
+{% for i in messages %}
+<script>alert("{{i}}")</script>
+
+{% endfor %}
+
+
+
+{% endblock %}
